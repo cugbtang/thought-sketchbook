@@ -3,7 +3,7 @@
 给幼儿园大班小朋友的思维训练小游戏，把纸质练习册上的题目改成了平板上能玩的游戏。
 闯关游戏和教小学一到四年级 64 首古诗词的「古诗小剧场」从首页 `index.html` 进，每个游戏的代码在自己的文件夹里（见「开发」），零依赖、可离线，加到主屏幕就是一个 App；和小动物下的「五子棋」放在 `wuziqi/`，一架可以弹的 3D 三角钢琴「彩虹钢琴」放在 `piano/`，开心消消乐那样的十关闯关「动物消消乐」放在 `xiaoxiao/`，练三维空间感的 3D 小世界「魔方世界」放在 `mofang/`。
 
-在线玩：<https://cugbtang.github.io/thought-sketchbook>（本仓库部署）；原站：<https://decli.github.io/logicc>
+在线玩：<https://thought-sketchbook.pages.dev>（Cloudflare Pages）、<https://cugbtang.github.io/thought-sketchbook>（GitHub Pages）；原站：<https://decli.github.io/logicc>
 
 每个游戏进去先选难度，关卡是有设计意图的递进，不是单纯把格子变多。
 
@@ -368,7 +368,7 @@
 
 ### 换个网址（Cloudflare）
 
-github.io 打不开时，同一个仓库在 Cloudflare 上还部署了一份（Workers 的静态网站，绑在自己的子域名上，部署的是这个仓库的 `main`，推送后一分钟左右自动更新）。
+github.io 打不开时，同一个仓库在 Cloudflare Pages 上还部署了一份：<https://thought-sketchbook.pages.dev>（部署的是这个仓库的 `main`，推送后一分钟左右自动更新）。
 
 1. Cloudflare 后台 → Workers & Pages → 创建 → 导入 Git 仓库，选这个仓库，生产分支 `main`；不需要构建，整个仓库根目录就是网站
    （也可以建成 Pages 项目：框架选「无」，构建命令 `exit 0`，输出目录 `/`）。
